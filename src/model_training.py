@@ -1,7 +1,4 @@
-"""Step 3: train five models on the three text versions (15 experiments).
 
-Run from the project folder:  python src/model_training.py
-"""
 import joblib
 import pandas as pd
 from sklearn.ensemble import RandomForestClassifier

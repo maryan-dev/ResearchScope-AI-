@@ -1,17 +1,11 @@
-"""Step 4: compare the 15 experiments, save the best model and use it.
 
-Rule: the highest Macro F1 wins, because it treats all categories equally.
-If two experiments have the same Macro F1, the higher accuracy wins.
-
-Run from the project folder:  python src/model_evaluation.py
-"""
 import json
 import shutil
 
 import joblib
 import matplotlib
 
-matplotlib.use("Agg")  # save charts as files, without opening a window
+matplotlib.use("Agg") 
 import matplotlib.pyplot as plt
 import pandas as pd
 from scipy.optimize import minimize_scalar

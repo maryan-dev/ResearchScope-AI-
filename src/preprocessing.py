@@ -1,11 +1,4 @@
-r"""Step 1: clean the dataset and prepare the text in three ways.
 
-raw_text          the original text, unchanged
-letters_only      lowercase letters only, no stopwords, lemmatized
-academic_markers  light cleaning that keeps formulas, numbers and symbols
-
-Run from the project folder:  python src/preprocessing.py
-"""
 import re
 from functools import lru_cache
 from pathlib import Path

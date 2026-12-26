@@ -1,8 +1,4 @@
-"""Step 2: turn text into numbers with TF-IDF, and find keywords.
 
-TF-IDF gives a high value to a word that is frequent in one paper
-but rare in the other papers. Such words describe the topic well.
-"""
 import math
 import re
 from collections import Counter, defaultdict
@@ -96,16 +92,16 @@ def remove_plural_s(word):
 def extract_keywords(title, abstract, vectorizer, limit=10):
     """Return the most important phrases of one paper, best first."""
     vocabulary = vectorizer.vocabulary_
-    counts = Counter()              # how often each phrase appears
-    vocabulary_term = {}            # how the phrase is written in the TF-IDF vocabulary
-    written = defaultdict(Counter)  # how the phrase is written in the paper
+    counts = Counter()              
+    vocabulary_term = {}            
+    written = defaultdict(Counter)  
 
     for text, weight in ((title, 2), (abstract, 1)):  # title words count double
         for phrase in find_phrases(text):
             for size in (1, 2):
                 for start in range(len(phrase) - size + 1):
                     part = phrase[start:start + size]
-                    if part[-1][1] not in NOUNS:  # a keyword must end with a noun
+                    if part[-1][1] not in NOUNS:  
                         continue
                     words = [word for word, _ in part]
                     lemmas = [lemmatize(w) for w in re.findall(r"[a-z]+", " ".join(words).lower())]

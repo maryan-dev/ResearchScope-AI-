@@ -1,7 +1,4 @@
 
-# ResearchScope AI
-# File: src/data_inspection.py
-# Purpose: Inspect the original research paper dataset.
 
 from pathlib import Path
 import pandas as pd
