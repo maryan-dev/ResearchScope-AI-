@@ -1,0 +1,56 @@
+{
+  "best_model_name": "Linear SVM",
+  "preprocessing_version": "letters_only",
+  "preprocessing_label": "Letters Only",
+  "selection_metric": "macro_f1 (tie: accuracy)",
+  "accuracy": 0.8412,
+  "macro_precision": 0.8401,
+  "macro_recall": 0.8412,
+  "macro_f1": 0.8402,
+  "weighted_f1": 0.8401,
+  "n_train_samples": 24000,
+  "n_test_samples": 6000,
+  "categories": [
+    "astro-ph",
+    "cond-mat",
+    "cs",
+    "eess",
+    "hep-ph",
+    "hep-th",
+    "math",
+    "physics",
+    "quant-ph",
+    "stat"
+  ],
+  "supports_probabilities": true,
+  "confidence_scale": 3.2374,
+  "tfidf_config": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 20000,
+    "min_df": 2,
+    "sublinear_tf": true,
+    "lowercase": false
+  },
+  "model_params": {
+    "C": 0.5,
+    "class_weight": null,
+    "dual": "auto",
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "loss": "squared_hinge",
+    "max_iter": 1000,
+    "multi_class": "ovr",
+    "penalty": "l2",
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  }
+}

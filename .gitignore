@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment files (keep .env.example committed)
+.env
+frontend/.env
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Previous version of the project (kept locally for reference, not part of the app)
+_legacy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# # Data, trained artifacts and reports stay tracked: they are project deliverables
+# # and the API needs artifacts/ to serve predictions.
+/artifacts/models/academic_markers_k_nearest_neighbors.joblib
+/artifacts/models/academic_markers_linear_svm.joblib
+/artifacts/models/academic_markers_logistic_regression.joblib
+/artifacts/models/academic_markers_multinomial_naive_bayes.joblib
+/artifacts/models/academic_markers_random_forest.joblib
+/artifacts/models/letters_only_k_nearest_neighbors.joblib
+/artifacts/models/letters_only_linear_svm.joblib
+/artifacts/models/letters_only_logistic_regression.joblib
+/artifacts/models/letters_only_multinomial_naive_bayes.joblib
+/artifacts/models/letters_only_random_forest.joblib
+/artifacts/models/raw_text_k_nearest_neighbors.joblib
+/artifacts/models/raw_text_linear_svm.joblib
+/artifacts/models/raw_text_logistic_regression.joblib
+/artifacts/models/raw_text_multinomial_naive_bayes.joblib
+/artifacts/models/raw_text_random_forest.joblib
+/dataset/raw/arxiv10_raw.csv
+
+.venv/
+__pycache__/
+.env
+
+dataset/
+artifacts/backup/
